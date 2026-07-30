@@ -225,7 +225,7 @@ html {
 
 /* HEADER */
 header {
-  width: 100%;
+  width: 100vw;
   min-height: 100px;
 }
 
@@ -254,7 +254,6 @@ header {
   animation-range: 0px 340px;
 
   transition:
-    background-color 0.3s,
     width 0.3s,
     border-radius 0.3s;
 }
