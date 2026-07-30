@@ -1,0 +1,1051 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>НЕшкола сестёр</title>
+    <link rel="stylesheet" href="css/Style.css" />
+    <link rel="shortcut icon" href="Images/favicon.svg" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+      integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/swiper-bundle.min.css" />
+    <script src="js/swiper-bundle.min"></script>
+    <script src="js/Main.js" defer></script>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="header__wrapper">
+        <div class="header__promo-container">
+          <p class="promo">
+            <b>Мирские науки — сквозь призму шариата</b>
+            <br /><br />
+            Помогаем ребёнку видеть учебный путь и постепенно брать за него
+            ответственность.
+          </p>
+        </div>
+        <a href="/" class="header__logo-link">
+          <img class="logo" src="Images/Logo.svg" alt="" />
+        </a>
+
+        <nav class="header__nav">
+          <input onclick="toggleNavbar()" id="burger-toggle" type="checkbox" />
+          <label for="burger-toggle">
+            <span></span>
+          </label>
+
+          <ul id="navbar">
+            <li class="active">
+              <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                <span>Главная</span>
+              </a>
+            </li>
+            <li>
+              <button onclick="toggleSubMenu(this)" class="dropdown-btn">
+                <i class="fa-solid fa-book"></i>
+                <span>Обучение</span>
+                <i class="fa-solid fa-angle-down"></i>
+              </button>
+              <ul class="sub-menu">
+                <div>
+                  <li><a href="#">Годовое обучение</a></li>
+                  <li><a href="#">Отдельные блоки</a></li>
+                  <li><a href="#">Программы шариа / ФГОС</a></li>
+                  <li><a href="#">Как устроена система</a></li>
+                  <li><a href="#">Платформа</a></li>
+                </div>
+              </ul>
+            </li>
+            <li>
+              <button onclick="toggleSubMenu(this)" class="dropdown-btn">
+                <i class="fa-solid fa-user-group"></i>
+                <span>Родителям</span>
+                <i class="fa-solid fa-angle-down"></i>
+              </button>
+              <ul class="sub-menu">
+                <div>
+                  <li><a href="#">Поступление</a></li>
+                  <li><a href="#">Стоимость</a></li>
+                  <li><a href="#">Аттестация</a></li>
+                  <li><a href="#">Вопросы</a></li>
+                </div>
+              </ul>
+            </li>
+            <li>
+              <button onclick="toggleSubMenu(this)" class="dropdown-btn">
+                <i class="fa-solid fa-circle-info"></i>
+                <span>О нас</span>
+                <i class="fa-solid fa-angle-down"></i>
+              </button>
+              <ul class="sub-menu">
+                <div>
+                  <li><a href="#">О Нешколе</a></li>
+                  <li><a href="#">Педагоги</a></li>
+                  <li><a href="#">Отзывы</a></li>
+                  <li><a href="#">Контакты</a></li>
+                </div>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero__container">
+          <div class="hero__card">
+            <div class="hero__text">
+              <h1 class="hero__title">
+                РЕПЕТИТОРСКИЙ <br />
+                ЦЕНТР
+              </h1>
+
+              <p class="hero__desc">
+                - 5–9 уровни <br />
+                - живые уроки <br />
+                - небольшие раздельные группы <br />
+                - обучение на платформе <br />
+              </p>
+
+              <a class="hero__button" href="/">Оставить заявку</a>
+            </div>
+          </div>
+          <div class="hero__in-short">
+            Годовое обучение и отдельные предметные блоки для 5–9 уровней
+          </div>
+        </div>
+      </section>
+
+      <section class="features">
+        <div class="features__container">
+          <h1 class="features__title">
+            особенности <br />
+            нешколы
+          </h1>
+
+          <div class="feature__wrapper green FadeUp">
+            <h1 class="feature__number">01</h1>
+            <div class="feature__card">
+              <div class="feature__text">
+                <h2 class="feature__title">С воскресенья по четверг</h2>
+                <p class="feature__desc">
+                  Как в шариатских странах, пятница свободна для поклонения.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature__wrapper pink FadeUp">
+            <h1 class="feature__number">02</h1>
+            <div class="feature__card">
+              <div class="feature__text">
+                <h2 class="feature__title">1–2 мирских предмета в день</h2>
+                <p class="feature__desc">
+                  Помогает сосредоточиться на одном предмете и погрузиться в
+                  него без потери внимания.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature__wrapper brown FadeUp">
+            <h1 class="feature__number">03</h1>
+            <div class="feature__card">
+              <div class="feature__text">
+                <h2 class="feature__title">Длительность уроков 40 минут</h2>
+                <p class="feature__desc">
+                  Оптимальное время для изучения и освоения материала с
+                  практикой.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature__wrapper green FadeUp">
+            <h1 class="feature__number">04</h1>
+            <div class="feature__card">
+              <div class="feature__text">
+                <h2 class="feature__title">Уровни вместо классов</h2>
+                <p class="feature__desc">
+                  Наша система основана на уровнях, а не на классах, и уровни
+                  следуют тому же порядку, что и школьные классы.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature__wrapper pink FadeUp">
+            <h1 class="feature__number">05</h1>
+            <div class="feature__card">
+              <div class="feature__text">
+                <h2 class="feature__title">Раздельные группы</h2>
+                <p class="feature__desc">
+                  Мальчики и девочки учатся в отдельных классов, без смешения.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature__wrapper brown FadeUp">
+            <h1 class="feature__number">06</h1>
+            <div class="feature__card">
+              <div class="feature__text">
+                <h2 class="feature__title">Единый личный кабинет</h2>
+                <p class="feature__desc">
+                  Всё обучение организовано в одном удобном и понятном
+                  пространстве.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="who BlurOut">
+        <div class="who__container">
+          <div class="who__text">
+            <h1 class="who__title">КТО МЫ?</h1>
+            <div class="who__card Growth">
+              <p>
+                <b>Нешкола сестёр</b> основана кровными сёстрами c целью
+                развития у детей осознанности, самостоятельности и
+                богобоязненности.
+              </p>
+            </div>
+            <p class="who__desc SlideIn">
+              Наши собственные дети обучаются в центре в разных группах и с
+              разными учителями, без привилегий. <br />
+              Совершенствование учебного процесса – личная мотивация каждой из
+              нас.
+              <br />
+              <br />
+              Это и есть наша модель:<br />
+              <b>руководители внутри процесса.</b>
+            </p>
+          </div>
+          <a class="who__button" href="/">Подробнее о нас</a>
+        </div>
+      </section>
+
+      <section class="our-studying BlurOut">
+        <div class="our-studying__container">
+          <div class="our-studying__wrapper FadeUp">
+            <h1 class="our-studying__main-title">СИСТЕМА ОБУЧЕНИЯ</h1>
+
+            <div class="our-studying__cards">
+              <div class="our-studying__card PopOutEffect">
+                <div class="card__icon-wrapper">
+                  <img src="Images/icons/1.svg" alt="" class="card__icon" />
+                </div>
+                <div class="our-studying__card-text">
+                  <div class="our-studying__desc1">
+                    <h4 class="our-studying__title">
+                      Методика, основанная на личной практике
+                    </h4>
+                    <p class="our-studying__desc">
+                      Результат многолетнего опыта работы с собственными детьми
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="our-studying__card PopOutEffect">
+                <div class="card__icon-wrapper">
+                  <img src="Images/icons/2.svg" alt="" class="card__icon" />
+                </div>
+                <div class="our-studying__card-text">
+                  <div class="our-studying__desc2">
+                    <h4 class="our-studying__title">
+                      Ограниченное количество учеников
+                    </h4>
+                    <p class="our-studying__desc">
+                      Каждому ребёнку достаётся полноценное внимание и обратная
+                      связь
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="our-studying__card PopOutEffect">
+                <div class="card__icon-wrapper">
+                  <img src="Images/icons/3.svg" alt="" class="card__icon" />
+                </div>
+                <div class="our-studying__card-text">
+                  <div class="our-studying__desc3">
+                    <h4 class="our-studying__title">
+                      Модульно-блочная система обучения
+                    </h4>
+                    <p class="our-studying__desc">
+                      Каждый предмет изучается последовательно с погружением
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="our-studying__card PopOutEffect">
+                <div class="card__icon-wrapper">
+                  <img src="Images/icons/4.svg" alt="" class="card__icon" />
+                </div>
+                <div class="our-studying__card-text">
+                  <div class="our-studying__desc4">
+                    <h4 class="our-studying__title">Приоритеты в обучении</h4>
+                    <p class="our-studying__desc">
+                      Позволяют детям целенаправленно сочетать светские и
+                      религиозные науки
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="important BlurOut">
+        <div class="important__container">
+          <h1 class="important__title">ВАЖНО</h1>
+          <p class="important__text">
+            Мы - не школа в привычном понимании этого слова.
+            <br /><br />
+            <b>Наша цель</b> - создать для детей такую учебную среду, в которой
+            знания не отрываются от веры, а помогают ребёнку видеть в мирских
+            науках путь к довольству Аллаха.
+          </p>
+        </div>
+      </section>
+
+      <section class="modular-block BlurOut">
+        <div class="modular-block__container">
+          <h1 class="modular-block__title">
+            Схема модульно- <br />
+            блочной системы
+          </h1>
+
+          <div class="modular-block__grid">
+            <div class="modular-block__wrapper">
+              <div class="modular-block__card pink FadeUp">
+                <div class="modular-block__box">
+                  <img
+                    src="Images/icons/book-icon.svg"
+                    class="modular-block__icon"
+                    alt="book-icon"
+                  />
+                  <h3>Предмет</h3>
+                </div>
+                <img
+                  src="Images/icons/arrow-icon.svg"
+                  class="modular-block__arrow"
+                  alt="arrow-icon"
+                />
+                <div class="modular-block__box">
+                  <img
+                    src="Images/icons/puzzle-icon.svg"
+                    class="modular-block__icon"
+                    alt="puzzle-icon"
+                  />
+                  <h3>Блок</h3>
+                </div>
+              </div>
+              <p class="modular-block__desc SlideIn">
+                Каждый предмет в «Нешколе сестёр» мы изучаем как отдельный блок
+              </p>
+              <div class="modular-block__card green FadeUp">
+                <div class="modular-block__box">
+                  <img
+                    src="Images/icons/books-icon.svg"
+                    class="modular-block__icon"
+                    alt="books-icon"
+                  />
+                  <h3>2 предмета</h3>
+                </div>
+                <img
+                  src="Images/icons/arrow-icon.svg"
+                  class="modular-block__arrow"
+                  alt="arrow-icon"
+                />
+                <div class="modular-block__box">
+                  <img
+                    src="Images/icons/clicked_puzzles-icon.svg"
+                    class="modular-block__icon"
+                    alt="clicked_puzzles-icon"
+                  />
+                  <h3>Модуль</h3>
+                </div>
+              </div>
+              <p class="modular-block__desc SlideIn">
+                Сочетание двух параллельно изучаемых блоков составляет модуль
+              </p>
+            </div>
+
+            <div class="scheme__wrapper SlideIn">
+              <div class="scheme__modul">
+                <h2 class="scheme__title">Модуль 1</h2>
+                <p class="scheme__blocks green">
+                  • Блок 1 <br />
+                  • Блок 2
+                </p>
+                <svg
+                  class="custom__arrow"
+                  width="110"
+                  height="42"
+                  viewBox="0 0 110 42"
+                  xmlns="http://w3.org"
+                >
+                  <path
+                    d="M6 14V20C6 26 14 32 22 32H103M97 26L103 32L97 38"
+                    stroke="#b0b0b0"
+                    stroke-width="4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    fill="none"
+                  />
+                </svg>
+              </div>
+              <div class="scheme__modul">
+                <h2 class="scheme__title">Модуль 2</h2>
+                <p class="scheme__blocks pink">
+                  • Блок 3 <br />
+                  • Блок 4
+                </p>
+                <svg
+                  class="custom__arrow"
+                  width="110"
+                  height="42"
+                  viewBox="0 0 110 42"
+                  xmlns="http://w3.org"
+                >
+                  <path
+                    d="M6 14V20C6 26 14 32 22 32H103M97 26L103 32L97 38"
+                    stroke="#b0b0b0"
+                    stroke-width="4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    fill="none"
+                  />
+                </svg>
+              </div>
+              <div class="scheme__modul">
+                <h2 class="scheme__title">Модуль 3</h2>
+                <p class="scheme__blocks brown">
+                  • Блок 5 <br />
+                  • Блок 6
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="study-formats">
+        <div class="study-formats__container">
+          <h1 class="study-formats__title">Два способа учиться</h1>
+
+          <div class="study-formats__grid">
+            <div class="format-card format-card--primary FadeUp">
+              <div class="format-card-img">
+                <div class="format-card-overlay FadeUp">
+                  <h3 class="format-card__title">Годовое обучение</h3>
+                  <p class="format-card__desc">
+                    Комплексная программа по 5–9 уровням. Полное погружение в
+                    предметы.
+                  </p>
+                </div>
+              </div>
+              <ul class="format-card__list SlideIn">
+                <li>Все необходимые предметы и модули</li>
+                <li>Группы от 8 до 10 человек</li>
+                <li>Подготовка к аттестации</li>
+              </ul>
+              <a href="/" class="format-card__button PopOutEffect"
+                >Выбрать группу</a
+              >
+            </div>
+
+            <div class="format-card format-card--secondary FadeUp">
+              <div class="format-card-img format-card-img--secondary">
+                <div
+                  class="format-card-overlay format-card-overlay--secondary FadeUp"
+                >
+                  <h3 class="format-card__title">Отдельные предметные блоки</h3>
+                  <p class="format-card__desc">
+                    Возможность точечно усилить знания по конкретным дисциплинам
+                    без прохождения всей годовой программы.
+                  </p>
+                </div>
+              </div>
+              <ul class="format-card__list SlideIn">
+                <li>Гибкий выбор предметов</li>
+                <li>При наличии мест в группе</li>
+                <li>Подходит для восполнения пробелов</li>
+              </ul>
+              <a href="/" class="format-card__button PopOutEffect"
+                >Смотреть предметы</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="blocks BlurOut">
+        <div class="blocks__container">
+          <h1 class="blocks__title">
+            Блоки и структура <br />
+            обучения
+          </h1>
+
+          <div class="blocks__grid">
+            <div class="blocks__wrapper">
+              <input type="radio" name="slide" id="c1" />
+              <label for="c1" class="block__card FadeUp">
+                <div class="row">
+                  <div class="block__title">
+                    <h2>5-6</h2>
+                    <p>уровни</p>
+                  </div>
+                  <div class="block__desc">
+                    <ul class="list">
+                      <li class="check">Математика</li>
+                      <li class="cross">Информатика</li>
+                    </ul>
+                    <ul class="list">
+                      <li class="check">Русский язык</li>
+                      <li class="check">Литература шари’а</li>
+                      <li class="check">Литература</li>
+                    </ul>
+                    <ul class="list">
+                      <li class="check">История шари’а</li>
+                      <li class="check">История всемирная</li>
+                      <li class="cross">Обществознание</li>
+                      <li class="cross">ОБЖ</li>
+                    </ul>
+                    <ul class="list">
+                      <li class="check">География</li>
+                      <li class="check">Биология</li>
+                    </ul>
+                  </div>
+                  <a href="/" class="icon">
+                    <img src="Images/icons/arrow_in_circle-icon.svg" alt="" />
+                  </a>
+                </div>
+              </label>
+
+              <input type="radio" name="slide" id="c2" />
+              <label for="c2" class="block__card FadeUp">
+                <div class="row">
+                  <div class="block__title">
+                    <h2>7</h2>
+                    <p>уровень</p>
+                  </div>
+                  <div class="block__desc">
+                    <ul class="list2">
+                      <li class="check">Алгебра</li>
+                      <li class="check">Геометрия</li>
+                      <li class="cross">Информатика</li>
+                    </ul>
+                    <ul class="list2">
+                      <li class="check">Русский язык</li>
+                      <li class="check">Литература шари’а</li>
+                      <li class="check">Литература</li>
+                    </ul>
+                    <ul class="list2">
+                      <li class="check">История шари’а</li>
+                      <li class="check">История всемирная</li>
+                      <li class="cross">Обществознание</li>
+                      <li class="cross">ОБЖ</li>
+                    </ul>
+                    <ul class="list2">
+                      <li class="check">География</li>
+                      <li class="check">Биология</li>
+                      <li class="check">Физика</li>
+                    </ul>
+                  </div>
+                  <a href="/" class="icon">
+                    <img src="Images/icons/arrow_in_circle-icon.svg" alt="" />
+                  </a>
+                </div>
+              </label>
+
+              <input type="radio" name="slide" id="c3" />
+              <label for="c3" class="block__card FadeUp">
+                <div class="row">
+                  <div class="block__title">
+                    <h2>8-9</h2>
+                    <p>уровни</p>
+                  </div>
+                  <div class="block__desc">
+                    <ul class="list3">
+                      <li class="check">Алгебра</li>
+                      <li class="check">Геометрия</li>
+                      <li class="cross">Информатика</li>
+                    </ul>
+                    <ul class="list3">
+                      <li class="check">Русский язык</li>
+                      <li class="check">Литература шари’а</li>
+                      <li class="check">Литература</li>
+                    </ul>
+                    <ul class="list3">
+                      <li class="check">История шари’а</li>
+                      <li class="check">История всемирная</li>
+                      <li class="cross">Обществознание</li>
+                      <li class="cross">ОБЖ</li>
+                    </ul>
+                    <ul class="list3">
+                      <li class="check">География</li>
+                      <li class="check">Биология</li>
+                      <li class="check">Физика</li>
+                      <li class="check">Химия</li>
+                    </ul>
+                  </div>
+                  <a href="/" class="icon">
+                    <img src="Images/icons/arrow_in_circle-icon.svg" alt="" />
+                  </a>
+                </div>
+              </label>
+            </div>
+
+            <div class="about-blocks__wrapper">
+              <h3 class="about-blocks__title">
+                Почему некоторые школьные <br />
+                предметы отсутствуют?
+              </h3>
+              <p class="about-blocks__text">
+                Мы исключили дисциплины, которые: <br />
+                <span>∙</span> не соответствуют шари’ату, <br />
+                <span>∙</span> перегружают детей, не принося при этом реальной
+                пользы, <br />
+                <span>∙</span> не дают полноценного результата в онлайн-формате.
+                <br /><br />
+                <b>Наша цель</b> - сохранить фокус учащихся, их время, силы и
+                убеждения.
+              </p>
+              <a href="/" class="about-blocks__link">Подробнее >></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="programs">
+        <div class="programs__container">
+          <h1 class="programs__title">
+            Гуманитарный блок: <br />
+            История и Литература
+          </h1>
+          <p class="programs__desc FadeUp">
+            Два подхода к осмыслению прошлого и литературного наследия. <br />
+            Семья выбирает вектор, который лучше соответствует её ценностям.
+          </p>
+          <div class="programs__box">
+            <div class="program--sharia SlideIn">
+              <i class="fa-solid fa-seedling program__title-icon"></i>
+              <h3 class="program__title">
+                <span
+                  >ПРОГРАММА ШАРИА <br />
+                  (АВТОРСКАЯ)</span
+                >
+                <i class="fa-solid fa-circle-chevron-right"></i>
+              </h3>
+              <p class="program__subtitle">Ценностный ориентир</p>
+              <p class="program__desc">
+                Вектор истории и литературы, где события и произведения
+                изучаются с акцентом на исламскую этику, нравственный выбор
+                героев и духовное наследие.
+              </p>
+              <ul class="program__list">
+                <li class="program__list-item">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                  <span>Анализ исторических событий сквозь призму ислама.</span>
+                </li>
+                <li class="program__list-item">
+                  <i class="fa-solid fa-hand-holding-heart"></i>
+                  <span>Разбор литературы с акцентом на нравственность.</span>
+                </li>
+                <li class="program__list-item">
+                  <i class="fa-solid fa-award"></i>
+                  <span>Подготовка к аттестации без потери контекста.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="program--FGOS SlideIn-right">
+              <div class="box-right">
+                <i class="fa-solid fa-graduation-cap program__title-icon"></i>
+                <h3 class="program__title">
+                  <span>
+                    ПРОГРАММА С <br />
+                    ОПОРОЙ НА ФГОС
+                  </span>
+                  <i class="fa-solid fa-circle-chevron-right"></i>
+                </h3>
+                <p class="program__subtitle">Академический стандарт</p>
+              </div>
+              <p class="program__desc">
+                Классический глубокий курс, ориентированный на традиционную
+                государственную программу, расширенную авторскими методиками
+                Нешколы.
+              </p>
+              <ul class="program__list">
+                <li class="program__list-item">
+                  <i class="fa-solid fa-building-columns"></i>
+                  <span
+                    >Системное изучение мировой и отечественной истории.</span
+                  >
+                </li>
+                <li class="program__list-item">
+                  <i class="fa-solid fa-feather"></i>
+                  <span>Классический школьный канон литературы.</span>
+                </li>
+                <li class="program__list-item">
+                  <i class="fa-solid fa-graduation-cap"></i>
+                  <span
+                    >Соответствие школьным стандартам и аттестационным
+                    требованиям.</span
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="comparison-help FadeUp">
+            <h3>Не знаете, какую программу выбрать?</h3>
+            <p>
+              Мы подготовили подробную таблицу и гайд, где по полочкам разобрали
+              разницу в произведениях, акцентах и учебных материалах.
+            </p>
+            <div class="comparison-help__button">
+              <a href="/">Сравнить программы истории и литературы</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews">
+        <div class="reviews__container">
+          <div class="reviews__header">
+            <h1 class="reviews__title">
+              Отзывы родителей <br />
+              и учеников
+            </h1>
+            <p class="reviews__subtitle">
+              Что говорят о нашей системе и обучении
+            </p>
+          </div>
+
+          <div class="swiper myReviewsSwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide review-card">
+                <div class="review-card__header">
+                  <span class="review-card__author">Мама Сафии</span>
+                  <span class="review-card__badge">7 ур</span>
+                </div>
+                <div class="review-card__body">
+                  <p class="review-card__text">
+                    Хочу описать мои наблюдения за этот отрезок учебного года:
+                    <br />
+                    1. По причине платформы стало меньше поводов заходить в
+                    Телеграм, и соответственно меньше исрафа времени. <br />
+                    2. Меньше фитны. Общение все по делу, по учебе. Ничего
+                    лишнего. Что тоже очень важно прививать детям. <br />3.
+                    Ответственности больше на мой взгляд. Дочь начала учиться на
+                    платформе без моего постоянного контроля (что в Телеграм
+                    было постоянно), она как бы приняла ответственность за эту
+                    зону. При этом с радостью, ей очень нравится, Аллахумма
+                    барик. Она начала лучше планировать своё время и задачи,
+                    которые необходимо выполнить. Она полностью сама этим
+                    занимается. С меня остаётся только периодически уточнять,
+                    нужна ли ей помощь и все ли ей удаётся.
+                  </p>
+                </div>
+                <div class="review-card__footer">
+                  <p id="review-modal-1" class="review-card__more-btn">
+                    Читать дальше
+                  </p>
+                  <time class="review-card__date">хх.хх.хххх</time>
+                </div>
+              </div>
+
+              <div class="swiper-slide review-card">
+                <div class="review-card__header">
+                  <span class="review-card__author">Айсель</span>
+                  <span class="review-card__badge">6 уровень</span>
+                </div>
+                <div class="review-card__body">
+                  <p class="review-card__text">
+                    АльхамдулиЛлях, я ни капли не пожалела, что пришла в
+                    Нешколу. На мой взгляд это самая лучшая школа. Модульное
+                    обучение мне помогло получше усвоить каждый предмет,
+                    АльхамдулиЛлях. Мне понравились все устазы, надеюсь на
+                    следующий год попаду к ним. <br /><br />
+                    P. S. Моя сестренка на следующий год хочет в вашу школу!
+                  </p>
+                </div>
+                <div class="review-card__footer">
+                  <time class="review-card__date">хх.хх.хххх</time>
+                </div>
+              </div>
+
+              <div class="swiper-slide review-card">
+                <div class="review-card__header">
+                  <span class="review-card__author">Марьям</span>
+                  <span class="review-card__badge">6 уровень</span>
+                </div>
+                <div class="review-card__body">
+                  <p class="review-card__text">
+                    Мне очень сильно нравится эта школа ✨ Я только рада то что
+                    я учусь в этой школе так, как когда я училась в другой школе
+                    там было трудно, особенно то что в Телеграм вся домашка и т.
+                    д., и это очень сильно отвлекало от уроков, так как всегда
+                    либо подруги, либо кто-то другой писал и хотелось ответить
+                    им сразу (( И по милости Аллаха тут обучение и домашнее
+                    задания на платформе нечего не отвлекает. И большая милость
+                    Аллаха то что мы не можем переписываться с ученицами! И в
+                    этой школе есть очень хорошие правила баракяЛлаху фикум. То
+                    что если мы не сдадим дз, то мы сами понимаем, что с нами
+                    будет - это то что мы сами себе затрудняем учиться. И уроков
+                    мало альхамдулиЛлях. Зато дз сделал, пошел отдыхать. Я
+                    собираюсь оставаться в этой школе и на следующий год, ин шаа
+                    Аллах. И моя сестренка ин шаа Аллах тоже перейдет в эту
+                    школу на следующий год (ей очень понравились учителя которые
+                    меня преподавали). БаракяЛлаху фикум ✨ И очень удобно то
+                    что мы учимся по несколько предметов в месяц, так как когда
+                    мы заканчиваем, например биологию, то мы сможем ее сразу же
+                    сдать, ин шаа Аллах. Это очень удобно! ДжазакумуАллаху
+                    хайран за все ваши старания 💎
+                  </p>
+                </div>
+                <div class="review-card__footer">
+                  <p id="review-modal-2" class="review-card__more-btn">
+                    Читать дальше
+                  </p>
+                  <time class="review-card__date">хх.хх.хххх</time>
+                </div>
+              </div>
+
+              <div class="swiper-slide review-card">
+                <div class="review-card__header">
+                  <span class="review-card__author">Иман</span>
+                  <span class="review-card__badge">5 уровень</span>
+                </div>
+                <div class="review-card__body">
+                  <p class="review-card__text">
+                    АльхамдулиЛлях, обучение проходило хорошо, даже отлично )) Я
+                    не пожалела, что пришла в “Нешколу”, хочу и в следующем году
+                    учиться здесь. Я полюбила эту школу! АльхамдулиЛлях
+                    понравилась модульно-блочная система. <br />
+                    Устазы все, альхамдулиЛлях, идеальные и любимые! Хочу со
+                    всеми своими устазами обучаться в следующем году. Надеюсь на
+                    встречу с ними!
+                  </p>
+                </div>
+                <div class="review-card__footer">
+                  <time class="review-card__date">хх.хх.хххх</time>
+                </div>
+              </div>
+
+              <div class="swiper-slide review-card">
+                <div class="review-card__header">
+                  <span class="review-card__author">Аиша</span>
+                  <span class="review-card__badge">7 уровень</span>
+                </div>
+                <div class="review-card__body">
+                  <p class="review-card__text">
+                    Обучение на платформе мне очень понравилось, альхамдулиЛлях.
+                    Все очень удобно и разложено по полочкам, на каждый урок
+                    можно отдельно посмотреть журнал, учебник, записи уроков и
+                    т. д. Также приятно что ссылка на урок в одном месте, не
+                    нужно её постоянно искать, отправлять. Про блочную систему -
+                    от неё стоолько пользы, хвала Аллаху! Не нужно делать по 5
+                    разных заданий на каждый урок, в голове нет каши. Так как
+                    мало предметов, они хорошо закрепляются, но нужно их
+                    периодически повторять, чтобы не забыть ин шаа Ллах.
+                    Абсолютно все устазы прекрасные, очень доходчиво обьясняют,
+                    нет никакой напряжённости между нами. Постоянно спрашивают
+                    что нам непонятно, нет такого что хотят поскорее закончить
+                    урок, наоборот - время пролетает очень быстро, даже
+                    прощаться иногда не успеваем, конференция кончается))
+                    Единственное что я хотела бы добавить к платформе, это
+                    переписка с одногруппницами, чтобы можно было писать в л/с,
+                    так как иногда нужно что то спросить лично. Остальное всё
+                    нравится! Пусть Аллах воздаст благом всем, кто участвовал в
+                    создании этой школы, джазакумуЛлаху хайрон касирон,
+                    тоййибан, мубарокан!
+                  </p>
+                </div>
+                <div class="review-card__footer">
+                  <p id="review-modal-3" class="review-card__more-btn">
+                    Читать дальше
+                  </p>
+                  <time class="review-card__date">хх.хх.хххх</time>
+                </div>
+              </div>
+              <div class="swiper-slide review-card">
+                <div class="review-card__header">
+                  <span class="review-card__author">Адиля</span>
+                  <span class="review-card__badge">7 уровень</span>
+                </div>
+                <div class="review-card__body">
+                  <p class="review-card__text">
+                    В этом году я впервые училась онлайн, мне очень понравилось.
+                    Очень удобно, что в модульно-блочной системе обучения пару
+                    уроков в день, не нужно тратить много часов на домашнее
+                    задание, как это было раньше. Но трудновато проходить
+                    предметы за короткие сроки. Ещё один сложный момент - я
+                    сдавала аттестацию каждую четверть и мне было тяжело, потому
+                    что приходилось проходить самостоятельно или с мамой те
+                    предметы, которые мы ещё не прошли в группе. Устазы очень
+                    хорошие, ма шаа Аллах, баракяЛлаху фикум. Так же мне
+                    попалась хорошая, дружная группа. Пусть Аллах наградит вас
+                    за ваше старание, баракяЛлаху фикум!
+                  </p>
+                </div>
+                <div class="review-card__footer">
+                  <p id="review-modal-4" class="review-card__more-btn">
+                    Читать дальше
+                  </p>
+                  <time class="review-card__date">хх.хх.хххх</time>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-button-next">
+              <i class="fa-solid fa-circle-chevron-right"></i>
+            </div>
+            <div class="swiper-button-prev">
+              <i class="fa-solid fa-circle-chevron-left"></i>
+            </div>
+          </div>
+
+          <div class="reviews-section-all__button">
+            <a href="/reviews">Все отзывы</a>
+          </div>
+        </div>
+      </section>
+
+      <dialog id="modal-1" class="review-modal">
+        <button id="close-modal-1" class="review-modal__close">✕</button>
+        <div class="review-modal__header">
+          <span class="review-card__author">Мама Сафии</span>
+          <span class="review-card__badge">7 уровень</span>
+        </div>
+        <div class="review-modal__text">
+          Хочу описать мои наблюдения за этот отрезок учебного года:
+          <br />
+          1. По причине платформы стало меньше поводов заходить в Телеграм, и
+          соответственно меньше исрафа времени. <br />
+          2. Меньше фитны. Общение все по делу, по учебе. Ничего лишнего. Что
+          тоже очень важно прививать детям. <br />3. Ответственности больше на
+          мой взгляд. Дочь начала учиться на платформе без моего постоянного
+          контроля (что в Телеграм было постоянно), она как бы приняла
+          ответственность за эту зону. При этом с радостью, ей очень нравится,
+          Аллахумма барик. Она начала лучше планировать своё время и задачи,
+          которые необходимо выполнить. Она полностью сама этим занимается. С
+          меня остаётся только периодически уточнять, нужна ли ей помощь и все
+          ли ей удаётся.
+        </div>
+        <div class="review-card__footer">
+          <time class="review-card__date">12 мая 2026</time>
+        </div>
+      </dialog>
+
+      <dialog id="modal-2" class="review-modal">
+        <button id="close-modal-2" class="review-modal__close">✕</button>
+        <div class="review-modal__header">
+          <span class="review-card__author">Марьям</span>
+          <span class="review-card__badge">6 уровень</span>
+        </div>
+        <div class="review-modal__text">
+          Мне очень сильно нравится эта школа ✨ Я только рада то что я учусь в
+          этой школе так, как когда я училась в другой школе там было трудно,
+          особенно то что в Телеграм вся домашка и т. д., и это очень сильно
+          отвлекало от уроков, так как всегда либо подруги, либо кто-то другой
+          писал и хотелось ответить им сразу (( И по милости Аллаха тут обучение
+          и домашнее задания на платформе нечего не отвлекает. И большая милость
+          Аллаха то что мы не можем переписываться с ученицами! И в этой школе
+          есть очень хорошие правила баракяЛлаху фикум. То что если мы не сдадим
+          дз, то мы сами понимаем, что с нами будет - это то что мы сами себе
+          затрудняем учиться. И уроков мало альхамдулиЛлях. Зато дз сделал,
+          пошел отдыхать. Я собираюсь оставаться в этой школе и на следующий
+          год, ин шаа Аллах. И моя сестренка ин шаа Аллах тоже перейдет в эту
+          школу на следующий год (ей очень понравились учителя которые меня
+          преподавали). <br />
+          БаракяЛлаху фикум ✨ И очень удобно то что мы учимся по несколько
+          предметов в месяц, так как когда мы заканчиваем, например биологию, то
+          мы сможем ее сразу же сдать, ин шаа Аллах. Это очень удобно!
+          <br /><br />
+          ДжазакумуАллаху хайран за все ваши старания 💎
+        </div>
+        <div class="review-card__footer">
+          <time class="review-card__date">12 мая 2026</time>
+        </div>
+      </dialog>
+
+      <dialog id="modal-3" class="review-modal">
+        <button id="close-modal-3" class="review-modal__close">✕</button>
+        <div class="review-modal__header">
+          <span class="review-card__author">Аиша</span>
+          <span class="review-card__badge">7 уровень</span>
+        </div>
+        <div class="review-modal__text">
+          Обучение на платформе мне очень понравилось, альхамдулиЛлях. Все очень
+          удобно и разложено по полочкам, на каждый урок можно отдельно
+          посмотреть журнал, учебник, записи уроков и т. д. Также приятно что
+          ссылка на урок в одном месте, не нужно её постоянно искать,
+          отправлять. <br /><br />
+          Про блочную систему - от неё стоолько пользы, хвала Аллаху! Не нужно
+          делать по 5 разных заданий на каждый урок, в голове нет каши. Так как
+          мало предметов, они хорошо закрепляются, но нужно их периодически
+          повторять, чтобы не забыть ин шаа Ллах. <br /><br />
+          Абсолютно все устазы прекрасные, очень доходчиво обьясняют, нет
+          никакой напряжённости между нами. Постоянно спрашивают что нам
+          непонятно, нет такого что хотят поскорее закончить урок, наоборот -
+          время пролетает очень быстро, даже прощаться иногда не успеваем,
+          конференция кончается)) Единственное что я хотела бы добавить к
+          платформе, это переписка с одногруппницами, чтобы можно было писать в
+          л/с, так как иногда нужно что то спросить лично. Остальное всё
+          нравится! <br /><br />
+          Пусть Аллах воздаст благом всем, кто участвовал в создании этой школы,
+          джазакумуЛлаху хайрон касирон, тоййибан, мубарокан!
+        </div>
+        <div class="review-card__footer">
+          <time class="review-card__date">12 мая 2026</time>
+        </div>
+      </dialog>
+
+      <dialog id="modal-4" class="review-modal">
+        <button id="close-modal-4" class="review-modal__close">✕</button>
+        <div class="review-modal__header">
+          <span class="review-card__author">Адиля</span>
+          <span class="review-card__badge">7 уровень</span>
+        </div>
+        <div class="review-modal__text">
+          В этом году я впервые училась онлайн, мне очень понравилось. Очень
+          удобно, что в модульно-блочной системе обучения пару уроков в день, не
+          нужно тратить много часов на домашнее задание, как это было раньше. Но
+          трудновато проходить предметы за короткие сроки. Ещё один сложный
+          момент - я сдавала аттестацию каждую четверть и мне было тяжело,
+          потому что приходилось проходить самостоятельно или с мамой те
+          предметы, которые мы ещё не прошли в группе. <br /><br />
+          Устазы очень хорошие, ма шаа Аллах, баракяЛлаху фикум. Так же мне
+          попалась хорошая, дружная группа. Пусть Аллах наградит вас за ваше
+          старание, баракяЛлаху фикум!
+        </div>
+        <div class="review-card__footer">
+          <time class="review-card__date">12 мая 2026</time>
+        </div>
+      </dialog>
+    </main>
+  </body>
+</html>
