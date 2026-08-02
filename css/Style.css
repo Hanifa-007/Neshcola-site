@@ -1,6 +1,6 @@
 @font-face {
   font-family: "Noah";
-  src: url("../Fonts/Noah-Light.woff2") format("woff2");
+  src: url("https://s-4019.soholms.com/Noah-Light.woff2") format("woff2");
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -34,7 +34,7 @@ ul {
 
 h1 {
   font-family: "Noah", serif;
-  font-size: 26px;
+  font-size: clamp(1rem, 3vw + 1rem, 3rem);
   text-transform: uppercase;
   white-space: nowrap;
 
@@ -60,12 +60,17 @@ html {
   margin-inline: auto;
   position: relative;
   container: container / inline-size;
+  padding-top: 130px;
 }
 
 /* -- ДЕКСТОПНАЯ ВЕРСИЯ -- */
-@container (min-width: 768px) {
+@media (min-width: 768px) {
   [class*="__container"] {
-    max-width: 60%;
+    max-width: 80%;
+  }
+
+  section {
+    min-height: 100vh;
   }
 }
 
@@ -117,7 +122,7 @@ html {
 .FadeUp {
   animation: FadeUp both;
   animation-timeline: view();
-  animation-range: entry 20% cover 50%;
+  animation-range: entry 20% cover 40%;
 }
 
 @keyframes FadeUp {
@@ -192,7 +197,7 @@ html {
 .SlideIn {
   animation: SlideIn 0.5s both;
   animation-timeline: view();
-  animation-range: entry 20% cover 50%;
+  animation-range: entry 0 cover 30%;
 }
 
 @keyframes SlideIn {
@@ -355,6 +360,10 @@ header {
     position: relative; /* Обязательно! Чтобы сабменю позиционировалось относительно своего пункта */
   }
 
+  #navbar li.active a {
+    color: var(--grey_green);
+  }
+
   #navbar ul a,
   #navbar ul .dropdown-btn {
     height: 100%;
@@ -374,9 +383,6 @@ header {
   .dropdown-btn i:last-child {
     rotate: -90deg;
   }
-
-  /* Я убрал скрытие .dropdown-btn i:last-child (стрелочки), 
-     так как на десктопе она дает понять, что есть выпадающее меню */
 
   /* --- НАСТРОЙКА САБМЕНЮ (ЭФФЕКТ ПОЯВЛЕНИЯ СНИЗУ) --- */
   #navbar .sub-menu {
@@ -617,7 +623,7 @@ header {
   width: 100%;
   padding-bottom: 30px;
 
-  background-image: url(../Images/hero-img.png);
+  background-image: url(https://s-4019.soholms.com/hero-img.png);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center left;
@@ -629,61 +635,54 @@ header {
   position: relative;
 }
 
+.hero__card {
+  padding: 26px 20px 15px 20px;
+  background: rgba(255, 255, 255, 0);
+  backdrop-filter: blur(10px);
+  border: 1px solid white;
+  border-radius: 25px;
+  box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.089);
+  margin-top: 29vh;
+}
+
+.hero__text {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  text-align: left;
+}
+
+.hero__title {
+  color: #537474;
+  line-height: 1.4;
+  animation: none;
+  white-space: wrap;
+}
+
+.hero__desc {
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  margin-block: 15px;
+  line-height: 1.7;
+}
+
+.hero__button {
+  padding-inline: 53px;
+}
+
+.hero__in-short {
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 13px;
+  width: 308px;
+}
+
 /* --- ДЕСКТОПНАЯ СТРУКТУРА --- */
 
 /* --- МОБИЛЬНАЯ ВЕРСИЯ --- */
-@container hero (max-width: 768px) {
-  .hero__card {
-    width: 265px;
-    height: 269px;
-    padding: 26px 23px 15px 23px;
-    background: rgba(255, 255, 255, 0);
-    backdrop-filter: blur(10px);
-    border: 1px solid white;
-    border-radius: 25px;
-    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.089);
-
-    position: relative;
-    margin-top: 360px;
-  }
-
-  .hero__text {
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: center;
-    position: relative;
-    white-space: nowrap;
-
-    text-align: left;
-  }
-
-  .hero__title {
-    color: #537474;
-    line-height: 1.4;
-    animation: none;
-  }
-
-  .hero__desc {
-    color: white;
-    font-size: 13px;
-    font-weight: bold;
-    margin-block: 10px;
-    line-height: 1.7;
-  }
-
-  .hero__button {
-    padding-inline: 53px;
-  }
-
-  .hero__in-short {
-    color: white;
-    font-size: 16px;
-    font-weight: bold;
-    margin-top: 13px;
-    width: 308px;
-  }
-}
 
 /* FEATURES */
 
@@ -691,7 +690,7 @@ header {
   width: 100%;
   padding-bottom: 40px;
 
-  background-image: url(../Images/features-img.png);
+  background-image: url(https://s-4019.soholms.com/features-img.png);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -710,7 +709,6 @@ header {
 }
 
 .features__title {
-  margin-block: 60px 15px;
   color: var(--brown);
 }
 
@@ -817,7 +815,7 @@ header {
   width: 100%;
   padding-bottom: 30px;
 
-  background-image: url(../Images/who-img.png);
+  background-image: url(https://s-4019.soholms.com/who-img.png);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -835,7 +833,6 @@ header {
 @container who (max-width: 768px) {
   .who__text {
     position: relative;
-    margin-top: 28px;
   }
 
   .who__title {
@@ -885,16 +882,11 @@ header {
   width: 100%;
   padding-bottom: 170px;
 
-  background-image: url(../Images/system-img.png);
+  background-image: url(https://s-4019.soholms.com/system-img.png);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
   background-color: var(--brown);
-}
-
-.our-studying__container {
-  position: relative;
-  top: 120px;
 }
 
 .our-studying__wrapper {
@@ -990,16 +982,11 @@ header {
   width: 100%;
   height: 266.7px;
 
-  background-image: url(../Images/important-img.png);
+  background-image: url(https://s-4019.soholms.com/important-img.png);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center left;
   background-color: var(--beige);
-}
-
-.important__container {
-  position: relative;
-  top: 28px;
 }
 
 .important__title {
@@ -1024,15 +1011,11 @@ header {
   width: 100%;
   padding-bottom: 30px;
 
-  background-image: url(../Images/modular-block-img.png);
+  background-image: url(https://s-4019.soholms.com/modular-block-img.png);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
   background-color: var(--beige);
-}
-
-.modular-block__container {
-  padding-top: 36px;
 }
 
 .modular-block__title {
@@ -1176,7 +1159,7 @@ header {
   padding-block: 60px;
   background-color: var(--beige);
 
-  background-image: url(../Images/study-formats-img.png);
+  background-image: url(https://s-4019.soholms.com/study-formats-img.png);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center left;
@@ -1235,7 +1218,7 @@ header {
   height: 327px;
   min-width: 272px;
 
-  background-image: url(../Images/format-card--primary-img.jpg);
+  background-image: url(https://s-4019.soholms.com/format-card--primary-img.jpg);
   background-size: cover;
   background-position: center top;
   border-radius: 20px;
@@ -1244,7 +1227,7 @@ header {
 }
 
 .format-card-img--secondary {
-  background-image: url(../Images/format-card--secondary-img.png);
+  background-image: url(https://s-4019.soholms.com/format-card--secondary-img.png);
 }
 
 .format-card-overlay {
@@ -1324,7 +1307,7 @@ header {
   width: 100%;
   padding-bottom: 50px;
 
-  background-image: url(../Images/blocks-img.jpg);
+  background-image: url(https://s-4019.soholms.com/blocks-img.jpg);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -1454,11 +1437,11 @@ header {
 }
 
 .block__desc li.check::before {
-  background-image: url(../Images/checkmark-icon.svg);
+  background-image: url(https://s-4019.soholms.com/checkmark-icon.svg);
 }
 
 .block__desc li.cross::before {
-  background-image: url(../Images/cross-icon.svg);
+  background-image: url(https://s-4019.soholms.com/cross-icon.svg);
 }
 
 input:checked + .block__card,
@@ -1510,7 +1493,7 @@ input {
   width: 100%;
   padding-block: 60px;
 
-  background-image: url(../Images/programs-img.png);
+  background-image: url(https://s-4019.soholms.com/programs-img.png);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center right;
@@ -1672,16 +1655,7 @@ input {
   }
 }
 
-/* --- Сброс паддингов и базовые переменные --- */
-:root {
-  --reviews-bg-card: #f9fbf9;
-  --reviews-accent: #3b5a45;
-  --reviews-accent-hover: #2d4535;
-  --reviews-text-main: #2c3531;
-  --reviews-text-muted: #738079;
-  --reviews-badge-bg: #e2ede5;
-  --reviews-radius: 20px;
-}
+/* REVIEWS */
 
 .reviews {
   padding-block: 60px;
@@ -1692,6 +1666,15 @@ input {
   max-width: 150%;
   margin-inline: -20px;
   padding: 0 20px;
+}
+
+.swiper {
+  width: 100%; /* Занимает всю ширину родителя */
+  min-height: 300px; /* Задайте минимальную высоту, чтобы он не исчез */
+}
+
+.swiper-slide {
+  height: auto; /* Или задайте фиксированную высоту */
 }
 
 /* --- Заголовок секции --- */
@@ -1710,7 +1693,7 @@ input {
 
 .reviews__subtitle {
   font-size: 16px;
-  color: var(--reviews-text-muted);
+  color: #738079;
 }
 
 .reviews .swiper-button-next,
@@ -1799,15 +1782,8 @@ input {
 .review-card__text {
   font-size: clamp(0.15rem, 1.4vw + 0.5rem, 1rem);
   line-height: 1.55;
-  color: var(--reviews-text-main);
+  color: #2c3531;
   margin-bottom: 5px;
-
-  /* Обрезка на 3-й строчке */
-  display: -webkit-box;
-  -webkit-line-clamp: 15;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 
 .review-card__more-btn {
@@ -1842,8 +1818,12 @@ input {
 
 /* Кнопка "Все отзывы" */
 .reviews-section-all__button {
-  justify-self: center;
   margin-top: 50px;
+  margin-inline: auto;
+
+  > a {
+    color: white;
+  }
 }
 
 /* --- Стили для Модального Окна (JS версия) --- */
@@ -1889,7 +1869,7 @@ input {
   top: 20px;
   right: 20px;
   font-size: 35px;
-  color: var(--reviews-text-muted, #777);
+  color: #738079;
   background: none;
   border: none;
   cursor: pointer;
@@ -1897,19 +1877,25 @@ input {
 }
 
 .review-modal__close:hover {
-  color: var(--reviews-text-main, #333);
+  color: #2c3531;
 }
 
 /* Текст внутри окна */
 .review-modal__text {
   font-size: 15px;
   line-height: 1.6;
-  color: var(--reviews-text-main);
+  color: #2c3531;
   margin: 16px 0 20px 0;
 }
 
 /* -- ДЕКСТОПНАЯ ВЕРСИЯ -- */
 @container (min-width: 768px) {
+  .reviews__container {
+    max-width: 90%;
+    margin-inline: 0;
+    padding: 0;
+  }
+
   .reviews .swiper-button-prev {
     display: auto;
     left: calc(20% - 3rem);
