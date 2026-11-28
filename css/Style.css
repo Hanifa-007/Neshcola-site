@@ -623,7 +623,7 @@ header {
   width: 100%;
   padding-bottom: 30px;
 
-  background-image: url(/Images/hero-img.png);
+  background-image: url(../Images/hero-img.png);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center left;
