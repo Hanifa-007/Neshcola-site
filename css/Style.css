@@ -1,6 +1,6 @@
 @font-face {
   font-family: "Noah";
-  src: url("/Fonts/Noah-Light.woff2") format("woff2");
+  src: url("../Fonts/Noah-Light.woff2") format("woff2");
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -690,7 +690,7 @@ header {
   width: 100%;
   padding-bottom: 40px;
 
-  background-image: url(/Images/features-img.png);
+  background-image: url(../Images/features-img.png);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -815,7 +815,7 @@ header {
   width: 100%;
   padding-bottom: 30px;
 
-  background-image: url(/Images/who-img.png);
+  background-image: url(../Images/who-img.png);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -882,7 +882,7 @@ header {
   width: 100%;
   padding-bottom: 170px;
 
-  background-image: url(/Images/system-img.png);
+  background-image: url(../Images/system-img.png);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -982,7 +982,7 @@ header {
   width: 100%;
   height: 266.7px;
 
-  background-image: url(/Images/important-img.png);
+  background-image: url(../Images/important-img.png);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center left;
@@ -1011,7 +1011,7 @@ header {
   width: 100%;
   padding-bottom: 30px;
 
-  background-image: url(/Images/modular-block-img.png);
+  background-image: url(../Images/modular-block-img.png);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -1159,7 +1159,7 @@ header {
   padding-block: 60px;
   background-color: var(--beige);
 
-  background-image: url(/Images/study-formats-img.png);
+  background-image: url(../Images/study-formats-img.png);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center left;
@@ -1218,7 +1218,7 @@ header {
   height: 327px;
   min-width: 272px;
 
-  background-image: url(/Images/format-card--primary-img.jpg);
+  background-image: url(../Images/format-card--primary-img.jpg);
   background-size: cover;
   background-position: center top;
   border-radius: 20px;
@@ -1227,7 +1227,7 @@ header {
 }
 
 .format-card-img--secondary {
-  background-image: url(/Images/format-card--secondary-img.png);
+  background-image: url(../Images/format-card--secondary-img.png);
 }
 
 .format-card-overlay {
@@ -1307,7 +1307,7 @@ header {
   width: 100%;
   padding-bottom: 50px;
 
-  background-image: url(/Images/blocks-img.jpg);
+  background-image: url(../Images/locks-img.jpg);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -1437,11 +1437,11 @@ header {
 }
 
 .block__desc li.check::before {
-  background-image: url(/Images/checkmark-icon.svg);
+  background-image: url(../Images/checkmark-icon.svg);
 }
 
 .block__desc li.cross::before {
-  background-image: url(/Images/cross-icon.svg);
+  background-image: url(../Images/cross-icon.svg);
 }
 
 input:checked + .block__card,
@@ -1493,7 +1493,7 @@ input {
   width: 100%;
   padding-block: 60px;
 
-  background-image: url(/Images/programs-img.png);
+  background-image: url(../Images/programs-img.png);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center right;
